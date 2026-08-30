@@ -1,3 +1,5 @@
+
+
 # 📖 pyBooxDrop
 
 ![GitHub Actions Workflow Status - Unit Tests](https://img.shields.io/github/actions/workflow/status/filipgodlewski/pybooxdrop/ci.yml?style=for-the-badge&label=unit%20tests)
@@ -85,7 +87,8 @@ To do this, implement a simple `HttpClient` protocol with the required methods a
 
 ```python
 import httpx
-from boox import Boox, HttpClient
+from boox import Boox
+from boox.models.protocols import HttpClient
 
 class MyAdapter(HttpClient):
     def post(self, url: str, json: dict | None = None) -> Any:
